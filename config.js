@@ -90,7 +90,7 @@ window.CONFIG = {
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
     presentes: { mostrarTexto:false, posicao: {"left":28.902897239416934,"top":86.82211537558261,"width":42.32267434604633,"height":5.0382031257339115} },
-    dresscode: { mostrarTexto:false, posicao: {"left":28.182105506190094,"top":87.30150471148026,"width":43.84024311102237,"height":5.424626017007491} },
+    dresscode: { mostrarTexto:false, posicao: {"left":26.546332118610223,"top":83.96433385422166,"width":46.90733576277955,"height":6.115081820206692} },
     manual: { mostrarTexto:false, posicao: {"left":28.441195337460062,"top":85.2744510457582,"width":43.51436139676518,"height":5.194482130492145} }
   },
 
